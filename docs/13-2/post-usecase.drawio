@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="g_vS1NJWyli6iHoJJx2M">
+    <mxGraphModel dx="1366" dy="1162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fRReFm9S9E5QPGF73FLO-6" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;fontSize=27;" value="投稿アプリ" vertex="1">
+          <mxGeometry height="620" width="310" x="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="サイト利用希望者" vertex="1">
+          <mxGeometry height="140" width="70" x="120" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-20" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-21" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-22" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-23" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="ログイン済みユーザー" vertex="1">
+          <mxGeometry height="160" width="80" x="650" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="投稿を編集する" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="ユーザー登録する" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="ログインする" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="投稿一覧を見る" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="投稿を削除する" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="ログアウトする" vertex="1">
+          <mxGeometry height="80" width="120" x="335" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-17" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fRReFm9S9E5QPGF73FLO-18" edge="1" parent="1" source="fRReFm9S9E5QPGF73FLO-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fRReFm9S9E5QPGF73FLO-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
