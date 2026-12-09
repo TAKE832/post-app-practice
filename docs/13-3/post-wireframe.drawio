@@ -16,7 +16,7 @@
         <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-5" parent="1" style="whiteSpace=wrap;html=1;" value="カテゴリ" vertex="1">
           <mxGeometry height="60" width="120" x="110" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-6" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+        <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-6" parent="1" style="whiteSpace=wrap;html=1;" value="お知らせ /&amp;nbsp; 技術メモ / 雑記" vertex="1">
           <mxGeometry height="60" width="307" x="320" y="330" as="geometry" />
         </mxCell>
         <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-8" parent="1" style="whiteSpace=wrap;html=1;" value="本文" vertex="1">
@@ -26,10 +26,10 @@
           <mxGeometry height="60" width="307" x="320" y="450" as="geometry" />
         </mxCell>
         <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-13" parent="1" style="whiteSpace=wrap;html=1;" value="更新" vertex="1">
-          <mxGeometry height="60" width="120" x="320" y="600" as="geometry" />
+          <mxGeometry height="60" width="120" x="170" y="590" as="geometry" />
         </mxCell>
         <mxCell id="Pa_gRgU-BaEiZ6oKWcQa-14" parent="1" style="whiteSpace=wrap;html=1;" value="キャンセル" vertex="1">
-          <mxGeometry height="60" width="120" x="320" y="720" as="geometry" />
+          <mxGeometry height="60" width="120" x="450" y="590" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
