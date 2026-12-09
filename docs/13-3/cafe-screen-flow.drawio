@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="kn9e1MkfaQKiJ4m70bTO">
+    <mxGraphModel dx="1508" dy="1179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-9" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-26" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文する」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0007" y="-1" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-18" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-24" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文履歴」を押す&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1261" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-1" parent="1" style="whiteSpace=wrap;html=1;" value="商品一覧画面" vertex="1">
+          <mxGeometry height="89.23" width="200" x="330.01" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-10" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-29" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「支払い方法へ進む」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.1558" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-17" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-27" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「商品一覧画面」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.1271" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-23" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-35" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「変更を完了する」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.3282" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-2" parent="1" style="whiteSpace=wrap;html=1;" value="商品注文画面" vertex="1">
+          <mxGeometry height="89.23" width="200" x="130" y="357.95" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-11" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-31" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="確認画面へ進む」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.3395" y="-1" as="geometry">
+            <mxPoint x="-50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-19" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-30" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「戻る」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.4378" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-36" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;libavoidRouting=1;" target="Yz84jSbZK6GLaRm1AVKt-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="633" />
+              <mxPoint x="110" y="142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-39" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「商品一覧画面に戻る」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0705" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-3" parent="1" style="whiteSpace=wrap;html=1;" value="代金支払い画面" vertex="1">
+          <mxGeometry height="89.23" width="200" x="130" y="610.77" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-41" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-44" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「詳細」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0607" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-4" parent="1" style="whiteSpace=wrap;html=1;" value="お客様の注文一覧画面" vertex="1">
+          <mxGeometry height="110" width="162.86" x="150" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-12" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-32" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「支払い方法に戻る」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.2374" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-14" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=classic;endFill=1;" target="Yz84jSbZK6GLaRm1AVKt-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-20" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文内容を確定」ボタンを押す" vertex="1">
+          <mxGeometry relative="1" x="0.07" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-22" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-33" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「「注文商品の変更」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0156" y="3" as="geometry">
+            <mxPoint y="31" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-38" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;libavoidRouting=1;" target="Yz84jSbZK6GLaRm1AVKt-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="633" />
+              <mxPoint x="750" y="142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-40" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文をキャンセルする」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0002" y="1" as="geometry">
+            <mxPoint x="-19" y="-68" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-5" parent="1" style="whiteSpace=wrap;html=1;" value="注文内容と支払い方法の確認画面" vertex="1">
+          <mxGeometry height="89.23" width="200" x="530" y="610.77" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-16" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-25" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「商品一覧画面」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.4013" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-6" parent="1" style="whiteSpace=wrap;html=1;" value="注文履歴確認画面" vertex="1">
+          <mxGeometry height="89.23" width="200" x="530" y="357.95" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-42" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-45" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文を確認する」ボタンを押す" vertex="1">
+          <mxGeometry relative="1" x="-0.129" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-43" edge="1" parent="1" source="Yz84jSbZK6GLaRm1AVKt-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Yz84jSbZK6GLaRm1AVKt-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-46" connectable="0" parent="Yz84jSbZK6GLaRm1AVKt-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「受け渡しを完了」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.453" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yz84jSbZK6GLaRm1AVKt-7" parent="1" style="whiteSpace=wrap;html=1;" value="注文詳細画面" vertex="1">
+          <mxGeometry height="110" width="162.86" x="557.14" y="890" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
