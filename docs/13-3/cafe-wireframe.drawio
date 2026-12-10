@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="Z0fWpxPCpjjkgDNfC7gU">
+    <mxGraphModel dx="1366" dy="1162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-1" parent="1" style="whiteSpace=wrap;html=1;" value="本日のメニュー" vertex="1">
+          <mxGeometry height="93.23" width="640" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-2" parent="1" style="whiteSpace=wrap;html=1;" value="商品名" vertex="1">
+          <mxGeometry height="93.23" width="640" x="80" y="235.39" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-4" parent="1" style="whiteSpace=wrap;html=1;" value="商品の値段" vertex="1">
+          <mxGeometry height="93.23" width="120" x="600" y="375.23" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-5" parent="1" style="whiteSpace=wrap;html=1;" value="商品の説明" vertex="1">
+          <mxGeometry height="93.23" width="500" x="80" y="375.23" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-6" parent="1" style="whiteSpace=wrap;html=1;" value="商品名" vertex="1">
+          <mxGeometry height="93.23" width="640" x="80" y="530.62" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-7" parent="1" style="whiteSpace=wrap;html=1;" value="商品の値段" vertex="1">
+          <mxGeometry height="93.23" width="120" x="600" y="670.46" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-8" parent="1" style="whiteSpace=wrap;html=1;" value="商品の説明" vertex="1">
+          <mxGeometry height="93.23" width="500" x="80" y="670.46" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-9" parent="1" style="whiteSpace=wrap;html=1;" value="以下に同じ" vertex="1">
+          <mxGeometry height="93.23" width="640" x="80" y="825.85" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-10" parent="1" style="whiteSpace=wrap;html=1;" value="注文する" vertex="1">
+          <mxGeometry height="93.23" width="320" x="80" y="996.77" as="geometry" />
+        </mxCell>
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-11" parent="1" style="whiteSpace=wrap;html=1;" value="注文履歴" vertex="1">
+          <mxGeometry height="93.23" width="300" x="420" y="996.77" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
