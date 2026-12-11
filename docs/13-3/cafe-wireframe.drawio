@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" scale="1" border="0">
   <diagram name="ページ-1" id="Z0fWpxPCpjjkgDNfC7gU">
-    <mxGraphModel dx="1227" dy="1044" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1248" dy="1062" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -33,6 +33,12 @@
         </mxCell>
         <mxCell id="oG7rHNkeGDSWmJc9bCgK-11" parent="1" style="whiteSpace=wrap;html=1;" value="注文履歴" vertex="1">
           <mxGeometry height="93.23" width="300" x="420" y="996.77" as="geometry" />
+        </mxCell>
+        <mxCell id="KYm2WkSAhP0gxyEo6lzu-1" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="10" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="KYm2WkSAhP0gxyEo6lzu-2" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="10" y="953" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
