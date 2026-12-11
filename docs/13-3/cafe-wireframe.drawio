@@ -1,29 +1,26 @@
 <mxfile host="app.diagrams.net" scale="1" border="0">
   <diagram name="ページ-1" id="Z0fWpxPCpjjkgDNfC7gU">
-    <mxGraphModel dx="1248" dy="1062" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1508" dy="1283" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-16" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="280" width="720" x="40" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-15" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="280" width="720" x="40" y="220" as="geometry" />
+        </mxCell>
         <mxCell id="oG7rHNkeGDSWmJc9bCgK-1" parent="1" style="whiteSpace=wrap;html=1;" value="本日の商品" vertex="1">
           <mxGeometry height="93.23" width="640" x="80" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-2" parent="1" style="whiteSpace=wrap;html=1;" value="商品名" vertex="1">
-          <mxGeometry height="93.23" width="640" x="80" y="235.39" as="geometry" />
-        </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-4" parent="1" style="whiteSpace=wrap;html=1;" value="商品の値段" vertex="1">
-          <mxGeometry height="93.23" width="120" x="600" y="375.23" as="geometry" />
-        </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-5" parent="1" style="whiteSpace=wrap;html=1;" value="商品の説明" vertex="1">
-          <mxGeometry height="93.23" width="500" x="80" y="375.23" as="geometry" />
-        </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-6" parent="1" style="whiteSpace=wrap;html=1;" value="商品名" vertex="1">
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-6" parent="1" style="whiteSpace=wrap;html=1;" value="チーズケーキ" vertex="1">
           <mxGeometry height="93.23" width="640" x="80" y="530.62" as="geometry" />
         </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-7" parent="1" style="whiteSpace=wrap;html=1;" value="商品の値段" vertex="1">
-          <mxGeometry height="93.23" width="120" x="600" y="670.46" as="geometry" />
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-7" parent="1" style="whiteSpace=wrap;html=1;" value="６５０円" vertex="1">
+          <mxGeometry height="93.23" width="120" x="510" y="670.46" as="geometry" />
         </mxCell>
-        <mxCell id="oG7rHNkeGDSWmJc9bCgK-8" parent="1" style="whiteSpace=wrap;html=1;" value="商品の説明" vertex="1">
-          <mxGeometry height="93.23" width="500" x="80" y="670.46" as="geometry" />
+        <mxCell id="oG7rHNkeGDSWmJc9bCgK-8" parent="1" style="whiteSpace=wrap;html=1;" value="○○のとれたての牛乳を使用し、塩分控えめで製造した自慢の一品" vertex="1">
+          <mxGeometry height="93.23" width="410" x="80" y="670.46" as="geometry" />
         </mxCell>
         <mxCell id="oG7rHNkeGDSWmJc9bCgK-9" parent="1" style="whiteSpace=wrap;html=1;" value="以下に同じ" vertex="1">
           <mxGeometry height="93.23" width="640" x="80" y="825.85" as="geometry" />
@@ -39,6 +36,21 @@
         </mxCell>
         <mxCell id="KYm2WkSAhP0gxyEo6lzu-2" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
           <mxGeometry height="10" width="810" x="10" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-4" parent="1" style="whiteSpace=wrap;html=1;" value="５０個" vertex="1">
+          <mxGeometry height="93.23" width="80" x="640" y="670.46" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-10" parent="1" style="whiteSpace=wrap;html=1;" value="オリジナルコーヒー" vertex="1">
+          <mxGeometry height="92" width="650" x="70" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-11" parent="1" style="whiteSpace=wrap;html=1;" value="５００円" vertex="1">
+          <mxGeometry height="92" width="121.87" x="506.72" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-12" parent="1" style="whiteSpace=wrap;html=1;" value="マスターが厳選した当店のオリジナルコーヒーです。" vertex="1">
+          <mxGeometry height="92" width="416.41" x="70" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="LJ6FEGBpqnoI3RImlDjI-13" parent="1" style="whiteSpace=wrap;html=1;" value="１００個" vertex="1">
+          <mxGeometry height="92" width="81.25" x="638.75" y="378" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
