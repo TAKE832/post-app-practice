@@ -1,0 +1,35 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="CfiFtUWSgwyneDeYN1Yi">
+    <mxGraphModel dx="603" dy="513" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-4" edge="1" parent="1" source="Hks5jrD-Ldvb9-9wmQ0Z-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="Hks5jrD-Ldvb9-9wmQ0Z-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-6" connectable="0" parent="Hks5jrD-Ldvb9-9wmQ0Z-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1人のユーザーは&lt;div&gt;複数の投稿をすることができる&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1462" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-1" parent="1" style="whiteSpace=wrap;html=1;" value="users" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-5" edge="1" parent="1" source="Hks5jrD-Ldvb9-9wmQ0Z-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="Hks5jrD-Ldvb9-9wmQ0Z-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-8" connectable="0" parent="Hks5jrD-Ldvb9-9wmQ0Z-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1つのカテゴリは&lt;div&gt;複数の投稿に付けられる&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1228" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-2" parent="1" style="whiteSpace=wrap;html=1;" value="categories" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Hks5jrD-Ldvb9-9wmQ0Z-3" parent="1" style="whiteSpace=wrap;html=1;" value="posts" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
