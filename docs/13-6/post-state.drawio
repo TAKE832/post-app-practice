@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.116 Safari/537.36">
+  <diagram id="R2lEEEUBdFMjLlhIrx00" name="ページ-1">
+    <mxGraphModel dx="863" dy="1081" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-77" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="495" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-60" edge="1" parent="1" source="FOcfwFipaTuMHgtE5o2W-52" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="FOcfwFipaTuMHgtE5o2W-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-52" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#000000,#000000);" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="180" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-54" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="170" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-55" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#000000,#000000);" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="180" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-61" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" x="0.0049" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="210" />
+            </Array>
+            <mxPoint x="254.99999999999977" y="210" as="sourcePoint" />
+            <mxPoint x="460" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-62" connectable="0" parent="FOcfwFipaTuMHgtE5o2W-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿者が非公開にする" vertex="1">
+          <mxGeometry relative="1" x="0.1415" y="-2" as="geometry">
+            <mxPoint x="-15" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-66" edge="1" parent="1" source="FOcfwFipaTuMHgtE5o2W-57" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FOcfwFipaTuMHgtE5o2W-67">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="194.89473684210543" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-68" connectable="0" parent="FOcfwFipaTuMHgtE5o2W-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿を削除する" vertex="1">
+          <mxGeometry relative="1" x="0.1417" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-57" parent="1" style="whiteSpace=wrap;html=1;" value="公開" vertex="1">
+          <mxGeometry height="60" width="120" x="135" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-63" edge="1" parent="1" source="FOcfwFipaTuMHgtE5o2W-59" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="FOcfwFipaTuMHgtE5o2W-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-64" connectable="0" parent="FOcfwFipaTuMHgtE5o2W-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿者が公開にする" vertex="1">
+          <mxGeometry relative="1" x="-0.0739" y="5" as="geometry">
+            <mxPoint x="-5" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-59" parent="1" style="whiteSpace=wrap;html=1;" value="非公開" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-69" edge="1" parent="1" source="FOcfwFipaTuMHgtE5o2W-67" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="FOcfwFipaTuMHgtE5o2W-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-67" parent="1" style="whiteSpace=wrap;html=1;" value="削除済み" vertex="1">
+          <mxGeometry height="60" width="120" x="135" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-71" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#000000,#000000);" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="505" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-72" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FOcfwFipaTuMHgtE5o2W-76">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="260" as="sourcePoint" />
+            <mxPoint x="519.8947368421054" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-73" connectable="0" parent="FOcfwFipaTuMHgtE5o2W-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿を削除する" vertex="1">
+          <mxGeometry relative="1" x="0.1417" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-75" edge="1" parent="1" source="FOcfwFipaTuMHgtE5o2W-76" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="FOcfwFipaTuMHgtE5o2W-77">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FOcfwFipaTuMHgtE5o2W-76" parent="1" style="whiteSpace=wrap;html=1;" value="削除済み" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
