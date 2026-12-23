@@ -35,6 +35,7 @@ orders（注文）
 | clerk_id | BIGINT | NOT NULL, FOREIGN KEY | 注文を管理する店員の番号 |
 | customer_id | BIGINT | NOT NULL, FOREIGN KEY | 注文したお客様の番号 |
 | order_code | CHAR(6) | NOT NULL, UNIQUE, CHECK (order_code REGEXP '^[0-9]{6}$') | 注文にランダムに付ける番号 |
+| total_price | INT | NOT NULL | 支払った代金（履歴に残す必要があるため |
 | payment | BOOLEAN | DEFAULT 0（0: 未払い, 1: 支払い済み） | 支払いが済んでいるかどうか |
 | status | BOOLEAN | DEFAULT 0 (0: 未確認, 1: 確認済み) | 店員が注文を確認したかどうか |
 | handover | BOOLEAN | DEFAULT 0 (0: 未受け渡し, 1: 完了) | 受け渡しが完了したかどうか |
