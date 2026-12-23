@@ -63,6 +63,7 @@ order_product（注文内容）
 | order_id | BIGINT | NOT NULL, FOREIGN KEY | 注文の番号 |
 | product_id | BIGINT | NOT NULL, FOREIGN KEY | 注文された商品の番号 |
 | quantity | INT | NOT NULL, DEFAULT 1, CHECK (quantity BETWEEN 1 AND 5) | 注文された商品の個数 |
+| unit_price | INT | NOT NULL | 注文した時の、その商品1つ分の値段 |
 | created_at | TIMESTAMP | - | 注文作成日時 |
 | updated_at | TIMESTAMP | - | 注文更新日時 |
 | unique_order_product | - | UNIQUE KEY（order_id, product_id） | 同じ注文内で同じ商品が重複して登録されないようにする|
