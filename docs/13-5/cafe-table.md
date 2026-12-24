@@ -38,7 +38,7 @@ orders（注文）
 | total_price | INT | NOT NULL | 支払った代金「円」（履歴に残す必要があるため） |
 | payment | BOOLEAN | DEFAULT 0（0: 未払い, 1: 支払い済み） | 支払いが済んでいるかどうか |
 | status | BOOLEAN | DEFAULT 0 (0: 未確認, 1: 確認済み) | 店員が注文を確認したかどうか |
-| handover | BOOLEAN | DEFAULT 0 (0: 未受け渡し, 1: 完了) | 受け渡しが完了したかどうか |
+| handover | BOOLEAN | DEFAULT 0 (0: 受け取り前, 1: 受け渡し済み) | 受け渡しが完了したかどうか |
 | created_at | TIMESTAMP | - | 注文作成日時 |
 | updated_at | TIMESTAMP | - | 注文更新日時 |
 | completed_at | TIMESTAMP | - | 受け渡し完了日時(handoverが「1: 完了」になったとき) |
