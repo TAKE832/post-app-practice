@@ -1,12 +1,12 @@
 <mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.116 Safari/537.36" scale="1" border="0">
   <diagram id="R2lEEEUBdFMjLlhIrx00" name="ページ-1">
-    <mxGraphModel dx="1131" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+    <mxGraphModel dx="1341" dy="1141" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="TX2xbUTB0IuvunhufZmS-5" edge="1" parent="1" source="TX2xbUTB0IuvunhufZmS-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="140" y="1140" as="targetPoint" />
+            <mxPoint x="140" y="1210" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="TX2xbUTB0IuvunhufZmS-1" parent="1" style="whiteSpace=wrap;html=1;" value="お客様" vertex="1">
@@ -14,33 +14,33 @@
         </mxCell>
         <mxCell id="TX2xbUTB0IuvunhufZmS-6" edge="1" parent="1" source="TX2xbUTB0IuvunhufZmS-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="330" y="1140" as="targetPoint" />
+            <mxPoint x="330" y="1200" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-2" parent="1" style="whiteSpace=wrap;html=1;" value="表示される画面" vertex="1">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-2" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;br&gt;&lt;div&gt;表示する画面&lt;/div&gt;&lt;div&gt;（外部APIも含む）&lt;/div&gt;" vertex="1">
           <mxGeometry height="57.43" width="130.74" x="266.12" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-7" edge="1" parent="1" source="TX2xbUTB0IuvunhufZmS-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
-          <mxGeometry relative="1" x="-0.1862" as="geometry">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-7" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="-0.1854" as="geometry">
             <Array as="points">
-              <mxPoint x="538.5" y="529.43" />
+              <mxPoint x="537.76" y="522" />
             </Array>
-            <mxPoint x="540" y="1140" as="targetPoint" />
+            <mxPoint x="537.7699999999998" y="120.00000000000006" as="sourcePoint" />
+            <mxPoint x="540" y="1200" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-3" parent="1" style="whiteSpace=wrap;html=1;" value="注文と決済方法を登録する&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;システム&lt;/span&gt;" vertex="1">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-3" parent="1" style="whiteSpace=wrap;html=1;" value="システム" vertex="1">
           <mxGeometry height="57.43" width="130.74" x="473.14" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-8" edge="1" parent="1" source="TX2xbUTB0IuvunhufZmS-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
-          <mxGeometry relative="1" x="0.0291" as="geometry">
-            <Array as="points">
-              <mxPoint x="735.58" y="310" />
-            </Array>
-            <mxPoint x="740" y="1140" as="targetPoint" />
+        <mxCell id="TX2xbUTB0IuvunhufZmS-8" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="-0.0285" as="geometry">
+            <Array as="points" />
+            <mxPoint x="732.69" y="127.43000000000006" as="sourcePoint" />
+            <mxPoint x="738.06" y="1200" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-4" parent="1" style="whiteSpace=wrap;html=1;" value="データベース" vertex="1">
-          <mxGeometry height="57.43" width="130.74" x="669.26" y="70" as="geometry" />
+        <mxCell id="TX2xbUTB0IuvunhufZmS-4" parent="1" style="whiteSpace=wrap;html=1;" value="Session" vertex="1">
+          <mxGeometry height="57.43" width="130.74" x="670" y="70" as="geometry" />
         </mxCell>
         <mxCell id="TX2xbUTB0IuvunhufZmS-9" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.2222" as="geometry">
@@ -73,13 +73,13 @@
         <mxCell id="TX2xbUTB0IuvunhufZmS-13" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.2222" as="geometry">
             <Array as="points">
-              <mxPoint x="614.78" y="250" />
+              <mxPoint x="616.28" y="242.57" />
             </Array>
-            <mxPoint x="538.5" y="250" as="sourcePoint" />
-            <mxPoint x="734.62" y="250" as="targetPoint" />
+            <mxPoint x="540" y="242.57" as="sourcePoint" />
+            <mxPoint x="736.12" y="242.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-14" connectable="0" parent="TX2xbUTB0IuvunhufZmS-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文内容を登録する" vertex="1">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-14" connectable="0" parent="TX2xbUTB0IuvunhufZmS-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文内容をSessionに保存する" vertex="1">
           <mxGeometry relative="1" x="0.0741" y="6" as="geometry">
             <mxPoint x="-7" y="-4" as="offset" />
           </mxGeometry>
@@ -87,11 +87,11 @@
         <mxCell id="TX2xbUTB0IuvunhufZmS-15" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.225" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="280" as="sourcePoint" />
-            <mxPoint x="736.12" y="280" as="targetPoint" />
+            <mxPoint x="541.5" y="272.57" as="sourcePoint" />
+            <mxPoint x="737.62" y="272.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-17" connectable="0" parent="TX2xbUTB0IuvunhufZmS-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文を登録したことを返す" vertex="1">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-17" connectable="0" parent="TX2xbUTB0IuvunhufZmS-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文を保存したと返す" vertex="1">
           <mxGeometry relative="1" x="-0.1026" y="-2" as="geometry">
             <mxPoint x="12" y="-12" as="offset" />
           </mxGeometry>
@@ -103,7 +103,7 @@
             <mxPoint x="538.5" y="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TX2xbUTB0IuvunhufZmS-19" connectable="0" parent="TX2xbUTB0IuvunhufZmS-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文が登録されたことを返す" vertex="1">
+        <mxCell id="TX2xbUTB0IuvunhufZmS-19" connectable="0" parent="TX2xbUTB0IuvunhufZmS-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文が保存されたことを返す" vertex="1">
           <mxGeometry relative="1" x="0.0211" y="3" as="geometry">
             <mxPoint y="-7" as="offset" />
           </mxGeometry>
@@ -149,10 +149,10 @@
         <mxCell id="TX2xbUTB0IuvunhufZmS-27" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.2222" as="geometry">
             <Array as="points">
-              <mxPoint x="614.78" y="450" />
+              <mxPoint x="616.28" y="442.57" />
             </Array>
-            <mxPoint x="538.5" y="450" as="sourcePoint" />
-            <mxPoint x="734.62" y="450" as="targetPoint" />
+            <mxPoint x="540" y="442.57" as="sourcePoint" />
+            <mxPoint x="736.12" y="442.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="TX2xbUTB0IuvunhufZmS-28" connectable="0" parent="TX2xbUTB0IuvunhufZmS-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文の合計金額と&lt;div&gt;設定できる決済方法を読む&lt;/div&gt;" vertex="1">
@@ -163,10 +163,10 @@
         <mxCell id="TX2xbUTB0IuvunhufZmS-29" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.2222" as="geometry">
             <Array as="points">
-              <mxPoint x="614.78" y="480" />
+              <mxPoint x="616.28" y="472.57" />
             </Array>
-            <mxPoint x="538.5" y="480" as="sourcePoint" />
-            <mxPoint x="734.62" y="480" as="targetPoint" />
+            <mxPoint x="540" y="472.57" as="sourcePoint" />
+            <mxPoint x="736.12" y="472.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="TX2xbUTB0IuvunhufZmS-30" connectable="0" parent="TX2xbUTB0IuvunhufZmS-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="読んだ行を返す" vertex="1">
@@ -228,11 +228,11 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-5" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="630" as="sourcePoint" />
-            <mxPoint x="740" y="630" as="targetPoint" />
+            <mxPoint x="541.5" y="622.57" as="sourcePoint" />
+            <mxPoint x="741.5" y="622.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-6" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法を登録する" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-6" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法をSessionに保存する" vertex="1">
           <mxGeometry relative="1" x="0.0712" y="-5" as="geometry">
             <mxPoint x="-7" y="-15" as="offset" />
           </mxGeometry>
@@ -240,11 +240,11 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-7" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="660" as="sourcePoint" />
-            <mxPoint x="740" y="660" as="targetPoint" />
+            <mxPoint x="541.5" y="652.57" as="sourcePoint" />
+            <mxPoint x="741.5" y="652.57" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-8" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法を登録したことを返す" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-8" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法を保存したと返す" vertex="1">
           <mxGeometry relative="1" x="0.0244" as="geometry">
             <mxPoint y="-10" as="offset" />
           </mxGeometry>
@@ -256,7 +256,7 @@
             <mxPoint x="540" y="690" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-10" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法が登録されたことを返す" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-10" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済方法が保存されたことを返す" vertex="1">
           <mxGeometry relative="1" x="0.0857" y="-2" as="geometry">
             <mxPoint x="-4" y="-12" as="offset" />
           </mxGeometry>
@@ -264,8 +264,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-13" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
             <Array as="points" />
-            <mxPoint x="140" y="720" as="sourcePoint" />
-            <mxPoint x="330" y="720" as="targetPoint" />
+            <mxPoint x="140" y="710" as="sourcePoint" />
+            <mxPoint x="330" y="710" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-14" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="選んだ決済方法の&lt;div&gt;外部APIを呼ぶよう返す&lt;/div&gt;" vertex="1">
@@ -280,67 +280,75 @@
             <mxPoint x="330" y="750" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-21" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="外部決済遷移画面を呼び出す" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-21" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="外部決済遷移画面を呼び出す&lt;div&gt;（外部API）&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0454" y="-6" as="geometry">
-            <mxPoint x="1" y="-16" as="offset" />
+            <mxPoint x="1" y="-26" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-22" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
-            <Array as="points" />
-            <mxPoint x="140" y="780" as="sourcePoint" />
-            <mxPoint x="330" y="780" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="230" y="790" />
+            </Array>
+            <mxPoint x="140" y="790" as="sourcePoint" />
+            <mxPoint x="330" y="790" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-23" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="外部決済遷移画面を返す" vertex="1">
-          <mxGeometry relative="1" x="0.0783" y="-1" as="geometry">
-            <mxPoint y="-11" as="offset" />
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-23" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="外部決済遷移画面を返す&lt;div&gt;（外部API）&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0737" y="-1" as="geometry">
+            <mxPoint x="-2" y="-21" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-24" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
-            <Array as="points" />
-            <mxPoint x="140" y="810" as="sourcePoint" />
-            <mxPoint x="330" y="810" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="250" y="830" />
+            </Array>
+            <mxPoint x="140" y="830" as="sourcePoint" />
+            <mxPoint x="330" y="830" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-25" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済に必要な情報を入力する" vertex="1">
-          <mxGeometry relative="1" x="0.0454" as="geometry">
-            <mxPoint y="-10" as="offset" />
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-25" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済に必要な情報を入力する&lt;div&gt;（外部API）&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0421" as="geometry">
+            <mxPoint y="-20" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-26" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.3333" as="geometry">
-            <Array as="points" />
-            <mxPoint x="330" y="840" as="sourcePoint" />
-            <mxPoint x="540" y="840" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="440" y="850" />
+            </Array>
+            <mxPoint x="330" y="850" as="sourcePoint" />
+            <mxPoint x="540" y="850" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-27" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済が完了したことを送る" vertex="1">
-          <mxGeometry relative="1" x="-0.0333" y="2" as="geometry">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-27" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済サービスの識別子を返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0286" y="2" as="geometry">
             <mxPoint x="-1" y="-8" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-28" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="860" as="sourcePoint" />
-            <mxPoint x="740" y="860" as="targetPoint" />
+            <mxPoint x="541.5" y="880" as="sourcePoint" />
+            <mxPoint x="741.5" y="880" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-29" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済が済んだことを登録する" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-29" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="決済サービスから取得した識別子を&lt;div&gt;Sessionに保存する&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.06" y="7" as="geometry">
-            <mxPoint y="-3" as="offset" />
+            <mxPoint x="-7" y="-13" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-30" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
-            <Array as="points" />
-            <mxPoint x="540" y="890" as="sourcePoint" />
-            <mxPoint x="740" y="890" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="630" y="910" />
+            </Array>
+            <mxPoint x="541.5" y="910" as="sourcePoint" />
+            <mxPoint x="741.5" y="910" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-32" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払い済みにしたことを返す" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-32" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="識別子を保存したと返す" vertex="1">
           <mxGeometry relative="1" x="-0.02" y="-4" as="geometry">
             <mxPoint x="2" y="-14" as="offset" />
           </mxGeometry>
@@ -348,11 +356,11 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-33" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.3333" as="geometry">
             <Array as="points" />
-            <mxPoint x="330" y="920" as="sourcePoint" />
-            <mxPoint x="540" y="920" as="targetPoint" />
+            <mxPoint x="330" y="940" as="sourcePoint" />
+            <mxPoint x="540" y="940" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KEyFQWOP_kuPX9UcBV0r-34" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払い済みになったことを送る" vertex="1">
+        <mxCell id="KEyFQWOP_kuPX9UcBV0r-34" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="識別子を保存したことを送る" vertex="1">
           <mxGeometry relative="1" x="-0.0929" y="1" as="geometry">
             <mxPoint x="15" y="-9" as="offset" />
           </mxGeometry>
@@ -360,8 +368,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-36" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
             <Array as="points" />
-            <mxPoint x="140" y="940" as="sourcePoint" />
-            <mxPoint x="330" y="940" as="targetPoint" />
+            <mxPoint x="140" y="960" as="sourcePoint" />
+            <mxPoint x="330" y="960" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-38" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文内容と決済方法の&lt;div&gt;確認画面を呼ぶよう返す&lt;/div&gt;" vertex="1">
@@ -372,8 +380,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-40" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
             <Array as="points" />
-            <mxPoint x="140" y="970" as="sourcePoint" />
-            <mxPoint x="330" y="970" as="targetPoint" />
+            <mxPoint x="140" y="990" as="sourcePoint" />
+            <mxPoint x="330" y="990" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-41" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文内容と決済方法の&lt;div&gt;確認画面を求める&lt;/div&gt;" vertex="1">
@@ -384,8 +392,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-42" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.3333" as="geometry">
             <Array as="points" />
-            <mxPoint x="330" y="990" as="sourcePoint" />
-            <mxPoint x="540" y="990" as="targetPoint" />
+            <mxPoint x="330" y="1010" as="sourcePoint" />
+            <mxPoint x="540" y="1010" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-43" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文した商品の名前と個数、&lt;div&gt;合計金額と決済方法&lt;/div&gt;&lt;div&gt;を取ってくるようを頼む&lt;/div&gt;" vertex="1">
@@ -396,8 +404,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-44" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="1020" as="sourcePoint" />
-            <mxPoint x="740" y="1020" as="targetPoint" />
+            <mxPoint x="541.5" y="1040" as="sourcePoint" />
+            <mxPoint x="741.5" y="1040" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-45" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文した商品の名前と個数、&lt;div&gt;合計金額と決済方法を読む&lt;/div&gt;" vertex="1">
@@ -408,8 +416,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-46" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.3" as="geometry">
             <Array as="points" />
-            <mxPoint x="540" y="1050" as="sourcePoint" />
-            <mxPoint x="740" y="1050" as="targetPoint" />
+            <mxPoint x="541.5" y="1070" as="sourcePoint" />
+            <mxPoint x="741.5" y="1070" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-47" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="読んだ行を返す" vertex="1">
@@ -420,10 +428,10 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-48" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.3333" as="geometry">
             <Array as="points">
-              <mxPoint x="400" y="1080" />
+              <mxPoint x="400" y="1100" />
             </Array>
-            <mxPoint x="330" y="1080" as="sourcePoint" />
-            <mxPoint x="540" y="1080" as="targetPoint" />
+            <mxPoint x="330" y="1100" as="sourcePoint" />
+            <mxPoint x="540" y="1100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-49" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文した商品の名前と個数、&lt;div&gt;合計金額と決済方法を返す&lt;/div&gt;" vertex="1">
@@ -434,8 +442,8 @@
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-50" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" value="">
           <mxGeometry relative="1" width="140" x="-0.2632" as="geometry">
             <Array as="points" />
-            <mxPoint x="140" y="1110" as="sourcePoint" />
-            <mxPoint x="330" y="1110" as="targetPoint" />
+            <mxPoint x="140" y="1130" as="sourcePoint" />
+            <mxPoint x="330" y="1130" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="KEyFQWOP_kuPX9UcBV0r-51" connectable="0" parent="KEyFQWOP_kuPX9UcBV0r-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文内容と決済方法の&lt;div&gt;確認画面&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;を映す&lt;/span&gt;&lt;/div&gt;" vertex="1">
