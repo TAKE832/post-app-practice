@@ -30,18 +30,20 @@ clerks（店員）
 
 orders（注文）
 | カラム名 | データ型 | 制約 | 説明 |
-| :----------- | :-------- | :---------------------------------------- | :--------------------------- |
+| :------------- | :--------------- | :----------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
 | id | BIGINT | PRIMARY KEY, AUTO_INCREMENT | 注文を1つずつ区別する番号 |
 | clerk_id | BIGINT | NOT NULL, FOREIGN KEY | 注文を管理する店員の番号 |
 | customer_id | BIGINT | NOT NULL, FOREIGN KEY | 注文したお客様の番号 |
+| transaction_id | BIGINT | NOT NULL, FOREIGN KEY（外部APIから戻ってくる取引ID） | 注文に紐づいた取引の番号 |
 | order_code | CHAR(6) | NOT NULL, UNIQUE, CHECK (order_code REGEXP '^[0-9]{6}$') | 注文にランダムに付ける番号 |
 | total_price | INT | NOT NULL | 支払った代金「円」（履歴に残す必要があるため） |
-| payment | BOOLEAN | DEFAULT 0（0: 未払い, 1: 支払い済み） | 支払いが済んでいるかどうか |
+| payment_method | ENUM('unpaid', '', '') | NOT NULL, DEFAULT 'unpaid' | 使った決済方法を保存する |
 | status | BOOLEAN | DEFAULT 0 (0: 未確認, 1: 確認済み) | 店員が注文を確認したかどうか |
 | handover | BOOLEAN | DEFAULT 0 (0: 受け取り前, 1: 受け渡し済み) CHECK (handover = 0 OR (handover = 1 AND status = 1)) | 受け渡しが完了したかどうか |
 | created_at | TIMESTAMP | - | 注文作成日時 |
 | updated_at | TIMESTAMP | - | 注文更新日時 |
 | completed_at | TIMESTAMP | - | 受け渡し完了日時(handoverが「1: 完了」になったとき) |
+・payment_methodの候補は確認事項リストにまとめており、確認が取れ次第修正を加える
 ・completed_atの更新方法は、SQLのトリガーを作り、handover列が更新されたときに時間を書き換えるようにする
 
 products（商品）
